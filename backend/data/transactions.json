@@ -1,0 +1,133 @@
+[
+  {
+    "id": "1764585423986",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "withdraw",
+    "amount": 1000,
+    "fee": 50,
+    "method": "mobile",
+    "date": "2025-12-01T10:37:03.986Z"
+  },
+  {
+    "id": "1764586541022",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "repay",
+    "amount": 1050,
+    "fee": 50,
+    "date": "2025-12-01T10:55:41.022Z"
+  },
+  {
+    "id": "1764586883403",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "withdraw",
+    "amount": 100000,
+    "fee": 5000,
+    "method": "mobile",
+    "date": "2025-12-01T11:01:23.403Z"
+  },
+  {
+    "id": "1764586953812",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "repay",
+    "amount": 1050,
+    "fee": 50,
+    "date": "2025-12-01T11:02:33.812Z"
+  },
+  {
+    "id": "1764586970107",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "repay",
+    "amount": 1000,
+    "fee": 48,
+    "date": "2025-12-01T11:02:50.107Z"
+  },
+  {
+    "id": "1764589617182",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "withdraw",
+    "amount": 10000,
+    "fee": 500,
+    "method": "bank",
+    "date": "2025-12-01T11:46:57.182Z"
+  },
+  {
+    "id": "1764710296226",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "repay",
+    "amount": 10500,
+    "fee": 500,
+    "date": "2025-12-02T21:18:16.226Z"
+  },
+  {
+    "id": "1764710335234",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "withdraw",
+    "amount": 100000,
+    "fee": 5000,
+    "method": "mobile",
+    "date": "2025-12-02T21:18:55.234Z",
+    "status": "completed",
+    "payout_ref": "payout_1764710335234",
+    "recipient": "0708773962"
+  },
+  {
+    "id": "1764710377178",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "repay",
+    "amount": 10000,
+    "fee": 476,
+    "date": "2025-12-02T21:19:37.178Z"
+  },
+  {
+    "id": "1764753124708",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "withdraw",
+    "amount": 150000,
+    "fee": 7500,
+    "method": "mobile",
+    "date": "2025-12-03T09:12:04.708Z",
+    "status": "completed",
+    "payout_ref": "payout_1764753124708",
+    "recipient": "0708773962"
+  },
+  {
+    "id": "1764753307901",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "repay",
+    "amount": 10000,
+    "fee": 476,
+    "date": "2025-12-03T09:15:07.902Z"
+  },
+  {
+    "id": "1764754225274",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "withdraw",
+    "amount": 100000,
+    "fee": 5000,
+    "method": "bank",
+    "date": "2025-12-03T09:30:25.275Z",
+    "status": "completed",
+    "payout_ref": "payout_1764754225274",
+    "recipient": "647245927462894"
+  },
+  {
+    "id": "1764754236621",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "withdraw",
+    "amount": 100000,
+    "fee": 5000,
+    "method": "bank",
+    "date": "2025-12-03T09:30:36.621Z",
+    "status": "completed",
+    "payout_ref": "payout_1764754236621",
+    "recipient": "647245927462894"
+  },
+  {
+    "id": "1764754386454",
+    "email": "kamogadaniel999@gmail.com",
+    "type": "repay",
+    "amount": 100000,
+    "fee": 4762,
+    "date": "2025-12-03T09:33:06.454Z"
+  }
+]

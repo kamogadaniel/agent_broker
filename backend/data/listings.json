@@ -1,0 +1,73 @@
+[
+  {
+    "id": "1",
+    "title": "Green Valley Plot",
+    "brief": "Beautiful 1 acre plot overlooking the valley.",
+    "description": "A gently sloping acre with excellent soil, near the tarmac and amenities. Ideal for residential development.",
+    "price": 1500000,
+    "size": "1 acre",
+    "lat": -1.286389,
+    "lng": 36.817223,
+    "images": [
+      "/images/plot1-1.jpg",
+      "/images/plot1-2.jpg"
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Riverside Land",
+    "brief": "0.5 acre by the river, scenic and private.",
+    "description": "Half acre of riverside land with access road. Great for a weekend home or short-term rental development.",
+    "price": 800000,
+    "size": "0.5 acre",
+    "lat": -1.292066,
+    "lng": 36.821945,
+    "images": [
+      "/images/plot2-1.jpg"
+    ]
+  },
+  {
+    "id": "L1764536407061",
+    "title": "hillcountry",
+    "price": 10000,
+    "size": "100 decimals",
+    "description": "bsdvugwe7[9324g",
+    "images": [
+      "http://localhost:4000/uploads/1764536407028-rwjgd6s-466d3707-ff49-4246-9229-7e698c60f41c.png",
+      "http://localhost:4000/uploads/1764536407042-wl5x3wy-Thefearofplayingonlinedlsdls25.jpg",
+      "http://localhost:4000/uploads/1764536407043-w1a4xp6-governor0.PNG",
+      "http://localhost:4000/uploads/1764536407054-fk5rooj-DLS19Mod25DreamLeague25ApkDataAndroidOfflineDownload.jpg"
+    ],
+    "ownerEmail": null,
+    "createdAt": "2025-11-30T21:00:07.061Z"
+  },
+  {
+    "id": "L1764536538097",
+    "title": "kasangati",
+    "price": 1000000000,
+    "size": "5 acres",
+    "description": "the land is good and centrally located in own",
+    "images": [
+      "http://localhost:4000/uploads/1764536538068-ockrqqi-governor0.PNG",
+      "http://localhost:4000/uploads/1764536538083-04yo7gu-DLS19Mod25ChampionsLeagueAndroidOfflineMediafireDownload.jpg",
+      "http://localhost:4000/uploads/1764536538083-15pzprp-dls25vloggingonTikTok.jpg",
+      "http://localhost:4000/uploads/1764536538085-7aw5xav-file00000000146c71fd97031df806bcb50d.png"
+    ],
+    "ownerEmail": null,
+    "createdAt": "2025-11-30T21:02:18.097Z"
+  },
+  {
+    "id": "L1764753467683",
+    "title": "Naalya ss namugongo",
+    "price": 1000000000,
+    "size": "2 acres",
+    "description": "this land has electricity and well constructed raods in town at affordable price. contact me to buy the land ",
+    "images": [
+      "http://localhost:4000/uploads/1764753467671-j89y9w9-F6C49159-74F4-4AAD-BE63-85EDA95513D2.jpeg",
+      "http://localhost:4000/uploads/1764753467674-xss5m00-WhatsAppImage2025-12-02at22.11.05.jpeg",
+      "http://localhost:4000/uploads/1764753467674-s42gbg5-pay.PNG"
+    ],
+    "ownerEmail": null,
+    "createdAt": "2025-12-03T09:17:47.683Z"
+  }
+]

@@ -1,0 +1,131 @@
+[
+  {
+    "email": "alice@example.com",
+    "name": "Alice",
+    "balance": 1000000,
+    "shares": 100,
+    "companyShares": 0,
+    "packages": []
+  },
+  {
+    "email": "kamogadaniel999@gmail.com",
+    "name": "Daniel Kamoga",
+    "balance": 544550,
+    "packages": [
+      {
+        "packageId": "p1",
+        "packageAmount": 50000,
+        "date": "2025-11-30T20:32:35.834Z",
+        "paid": true
+      },
+      {
+        "packageId": "p1",
+        "packageAmount": 50000,
+        "date": "2025-11-30T20:32:39.701Z",
+        "paid": true
+      },
+      {
+        "packageId": "p1",
+        "packageAmount": 50000,
+        "date": "2025-11-30T20:32:42.347Z",
+        "paid": true
+      },
+      {
+        "packageId": "p2",
+        "packageAmount": 100000,
+        "date": "2025-11-30T20:32:44.435Z",
+        "paid": true
+      },
+      {
+        "packageId": "p2",
+        "packageAmount": 100000,
+        "date": "2025-11-30T20:48:58.331Z",
+        "paid": true
+      },
+      {
+        "packageId": "p2",
+        "packageAmount": 100000,
+        "date": "2025-11-30T20:49:02.640Z",
+        "paid": true
+      },
+      {
+        "packageId": "p2",
+        "packageAmount": 100000,
+        "date": "2025-11-30T20:49:04.902Z",
+        "paid": true
+      },
+      {
+        "packageId": "p2",
+        "packageAmount": 100000,
+        "date": "2025-11-30T20:49:11.512Z",
+        "paid": true
+      },
+      {
+        "packageId": "p2",
+        "packageAmount": 100000,
+        "date": "2025-11-30T20:49:14.689Z",
+        "paid": true
+      },
+      {
+        "packageId": "p2",
+        "packageAmount": 100000,
+        "date": "2025-11-30T20:49:16.990Z",
+        "paid": true
+      },
+      {
+        "packageId": "p4",
+        "packageAmount": 200000,
+        "date": "2025-11-30T20:49:23.991Z",
+        "paid": true
+      },
+      {
+        "packageId": "p1",
+        "packageAmount": 50000,
+        "date": "2025-11-30T20:50:55.042Z",
+        "paid": true
+      },
+      {
+        "packageId": "p2",
+        "packageAmount": 100000,
+        "date": "2025-11-30T20:58:50.901Z",
+        "paid": true
+      },
+      {
+        "packageId": "p4",
+        "packageAmount": 200000,
+        "date": "2025-11-30T21:01:09.137Z",
+        "paid": true
+      },
+      {
+        "packageId": "p2",
+        "packageAmount": 100000,
+        "date": "2025-11-30T21:02:29.585Z",
+        "paid": true
+      },
+      {
+        "packageId": "p2",
+        "packageAmount": 100000,
+        "date": "2025-11-30T21:06:43.612Z",
+        "paid": true
+      },
+      {
+        "packageId": "p3",
+        "packageAmount": 150000,
+        "date": "2025-11-30T21:14:57.648Z",
+        "paid": true
+      },
+      {
+        "packageId": "p4",
+        "packageAmount": 200000,
+        "date": "2025-12-03T09:15:40.899Z",
+        "paid": true,
+        "provider": "MTN"
+      }
+    ],
+    "shares": 0,
+    "companyShares": 100,
+    "propertyValue": 1000000,
+    "model2": true,
+    "companyClaim": 433761.9
+  }
+]
